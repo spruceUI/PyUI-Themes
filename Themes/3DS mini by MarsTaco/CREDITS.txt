@@ -57,5 +57,34 @@ No Nintendo wordmark or brand text appears; several glyphs are stylised,
 unbranded depictions of console hardware, accepted as the neutral-style
 interpretation for ticket 04.
 
+Loading wallpaper and frames (skin/app_loading_bg.png, skin/app_loading_01.png
+... skin/app_loading_05.png, skin/app_loading_merged.png):
+Supplied for this theme by the user as
+`3DS_mini_by_MarsTaco_ticket05_option3.zip` (2026-11-28), replacing an earlier
+in-repo proposal. Artwork: #1C1C1C backdrop with a subtle dashed rounded frame,
+a white gamepad silhouette and a blue-to-green progress glow over five 100x480
+frames. app_loading_merged.png is the pre-composited bg + last frame that
+Pixel2.sh uses first, so no stale SPRUCE wallpaper can win. No separate licence
+was supplied with this set; it is included here as contributed artwork. No
+third-party logo or trademark is used.
+
+In-game menu configuration (igm.json):
+Palette configuration only, no artwork. Follows the user's option3 artwork:
+panel_bg #2B2B2B, accent/title rule #2BFF9B, selection #3D3D3D and dim_bg
+#1C1C1C, using the theme's own Inter-Medium.ttf. Written against the
+documented spruceOS igm.json keys; no third-party asset. As documented by
+RetroArch/igm/README.md, a theme igm.json takes precedence over the user's
+In-Game Menu colourway.
+
+In-game POPUP panel (skin/bg-pop-menu-4.png):
+Also from `3DS_mini_by_MarsTaco_ticket05_option3.zip`: a #2B2B2B rounded panel
+with a bright green top rule and a dark bottom rule, replacing the theme's
+generated #2D2D2D panel. Same contributed-artwork terms as the loading set.
+
+No Nintendo logo, wordmark or brand text appears in any of the ticket 05 assets.
+The stock charging frames (skin/charging-01..05.png) were deliberately left
+untouched: they have no consumer in current PyUI/RetroArch code and their
+OnionOS provenance is still unresolved.
+
 This file records the source and licence of the assets added for tickets 02,
-03 and 04; it makes no claim about the other files shipped in the theme.
+03, 04 and 05; it makes no claim about the other files shipped in the theme.
