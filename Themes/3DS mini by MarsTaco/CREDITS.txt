@@ -32,5 +32,30 @@ no third-party artwork.
 
 No logo, brand mark or Nintendo-owned artwork is used in any status icon.
 
-This file records the source and licence of the assets added for tickets 02
-and 03; it makes no claim about the other files shipped in the theme.
+Console and app icons for the Games menu (icons/, icons/sel/, icons/app/):
+174 PNGs — 87 console glyphs plus 87 highlighted variants at 120x130, and
+32 app glyphs at 70x70 — recoloured into the theme's A1 3DS Home Squircle
+Tile six-colour palette from the base 640x480 set shipped in `SPRUCE`
+(`Themes/SPRUCE/icons/`). The recoloured sets were supplied for this theme as
+`3DS_mini_by_MarsTaco_console_icons_174.zip` and
+`3DS_mini_by_MarsTaco_app_icons_32.zip`. Sources, per `SPRUCE/CREDITS.txt`:
+
+- "Icons: tenlevels"; "RetroActive icon set -- baxysquare, baxy-retroarch-themes"
+  (MIT License), https://github.com/baxysquare/baxy-retroarch-themes ;
+  "EasyRPG swirl -- the EasyRPG Project (easyrpg.org)".
+- `SPRUCE/README.md` adds: "Console icons: Default OnionOS (libretro
+  systematic) with additional from retroactive"; "Icons: By Icons8 - Forma".
+- "System names, logos and hardware designs belong to their respective owners."
+
+Upstream does not split those sources per file. Only the RetroActive subset
+has an explicit permissive licence here (MIT); the OnionOS/libretro-derived
+remainder and the Icons8-attributed app glyphs have no stated licence in this
+repo. The repo's `README.md` carries a takedown policy, not a bundle licence.
+`SUPPORTED_SYSTEMS.md` and `SUPPORTED_APPS.md` list every shipped shortname.
+Recolouring is a derivative of those assets and does not change their terms.
+No Nintendo wordmark or brand text appears; several glyphs are stylised,
+unbranded depictions of console hardware, accepted as the neutral-style
+interpretation for ticket 04.
+
+This file records the source and licence of the assets added for tickets 02,
+03 and 04; it makes no claim about the other files shipped in the theme.
