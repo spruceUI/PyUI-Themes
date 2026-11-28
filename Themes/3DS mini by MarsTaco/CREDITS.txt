@@ -9,5 +9,28 @@ https://creativecommons.org/publicdomain/zero/1.0/
 Redistribution, modification and commercial use are permitted without
 attribution. No third-party artwork, logo or trademark is used.
 
-This file records only the source and licence of the keyboard assets added
-for ticket 02; it makes no claim about the other files shipped in the theme.
+Status icons — Wi-Fi, Bluetooth, volume, charging and battery
+(skin/icon-wifi-*.png, skin/icon-bluetooth-*.png, skin/icon-volume-*.png,
+skin/ic-power-charge-*.png, skin/power-*-icon.png):
+A complete 39-glyph set supplied for this theme, generated from the original
+MarsTaco battery glyphs in skin/ as the style reference: white #FFFFFF outline
+with #23A3E7 blue fill, #F8CA0B orange for charging and the 20% low-battery
+warning, on a transparent 48x48 canvas. Wi-Fi and Bluetooth had no sample in
+the original theme and were extrapolated from the same language; volume follows
+the shipped sound-icon.png speaker, charging and battery follow the shipped
+charge-100 and power glyphs. No third-party glyph set, logo or trademark was
+used. No separate upstream licence was supplied with the generated set; it is
+included here as contributed artwork.
+
+Top bar background (skin/bg-title.png):
+The original #2D2D2D bar was rebuilt to span the full 640px width so the
+status icons stay inside it: the bar's own uniform interior column fills
+x=80..639, and the left "m" badge is kept. The shipped rounded right end and
+its orphaned blue status badge were removed because they no longer match the
+firmware's right-aligned icon layout. Derived only from the theme's own asset;
+no third-party artwork.
+
+No logo, brand mark or Nintendo-owned artwork is used in any status icon.
+
+This file records the source and licence of the assets added for tickets 02
+and 03; it makes no claim about the other files shipped in the theme.
