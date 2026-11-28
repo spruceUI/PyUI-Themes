@@ -1,90 +1,43 @@
 3DS mini by MarsTaco — asset credits
 
-Keyboard keycaps and backdrop (skin/bg-btn-01-n.png, skin/bg-btn-01-f.png,
-skin/bg-grid-s.png):
-Original artwork drawn for this theme from its own palette — #282828 panel,
-#3D3D3D border, #3E3E3E selected fill and #6BB232 corner brackets. Dedicated
-to the public domain under CC0 1.0:
-https://creativecommons.org/publicdomain/zero/1.0/
-Redistribution, modification and commercial use are permitted without
-attribution. No third-party artwork, logo or trademark is used.
+New artwork
+Keyboard keycaps, backdrop, input bar, loading frames (app_loading_*.png,
+app_loading_merged.png), in-game popup panel (bg-pop-menu-4.png), in-game menu
+config (igm.json), and preview images: Gemini-generated and contributed for
+this theme by the contributor. No CC0 or other licence is asserted for the
+generated output; no third-party artwork or trademark.
+Status icons (skin/icon-wifi-*.png, skin/icon-bluetooth-*.png,
+skin/icon-volume-*.png, skin/ic-power-charge-*.png, skin/power-*-icon.png):
+same generated source, no third-party artwork; original blue #23A3E7 and
+orange #F8CA0B palette.
 
-Status icons — Wi-Fi, Bluetooth, volume, charging and battery
-(skin/icon-wifi-*.png, skin/icon-bluetooth-*.png, skin/icon-volume-*.png,
-skin/ic-power-charge-*.png, skin/power-*-icon.png):
-A complete 39-glyph set supplied for this theme, generated from the original
-MarsTaco battery glyphs in skin/ as the style reference: white #FFFFFF outline
-with #23A3E7 blue fill, #F8CA0B orange for charging and the 20% low-battery
-warning, on a transparent 48x48 canvas. Wi-Fi and Bluetooth had no sample in
-the original theme and were extrapolated from the same language; volume follows
-the shipped sound-icon.png speaker, charging and battery follow the shipped
-charge-100 and power glyphs. No third-party glyph set, logo or trademark was
-used. No separate upstream licence was supplied with the generated set; it is
-included here as contributed artwork.
+Interactive sounds
+sound/change.wav, sound/bgm.mp3, sound/bgm.__safe__.ogg: generated with Google
+Gemini and contributed for this theme by the contributor; the .ogg is derived
+from the MP3. Converted for device playback as a 44.1 kHz mono click and a
+48 kHz mono BGM (21.8 s). No third-party audio, sample or trademark.
 
-Top bar background (skin/bg-title.png):
-The original #2D2D2D bar was rebuilt to span the full 640px width so the
-status icons stay inside it: the bar's own uniform interior column fills
-x=80..639, and the left "m" badge is kept. The shipped rounded right end and
-its orphaned blue status badge were removed because they no longer match the
-firmware's right-aligned icon layout. Derived only from the theme's own asset;
-no third-party artwork.
+Inherited and recoloured assets
+Console and app icons (icons/, icons/sel/, icons/app/), top bar and list
+highlights are recoloured or derived from assets already shipped in this theme
+and in upstream SPRUCE. Upstream credits (SPRUCE/CREDITS.txt) name tenlevels,
+RetroActive by baxysquare (MIT), EasyRPG, OnionOS/libretro and Icons8 Forma.
+No Nintendo logo, wordmark or brand text appears.
 
-No logo, brand mark or Nintendo-owned artwork is used in any status icon.
+Fonts
+VarelaRound-Regular.ttf — Varela Round, Copyright 2023 The Varela Round Project
+Authors, SIL Open Font License 1.1; full text in OFL-VarelaRound.txt.
+Inter-Medium.ttf — Inter, SIL Open Font License 1.1 (bundled fallback).
+NuberNext-DemiBold.ttf was removed: commercial family, no redistribution licence.
 
-Console and app icons for the Games menu (icons/, icons/sel/, icons/app/):
-174 PNGs — 87 console glyphs plus 87 highlighted variants at 120x130, and
-32 app glyphs at 70x70 — recoloured into the theme's A1 3DS Home Squircle
-Tile six-colour palette from the base 640x480 set shipped in `SPRUCE`
-(`Themes/SPRUCE/icons/`). The recoloured sets were supplied for this theme as
-`3DS_mini_by_MarsTaco_console_icons_174.zip` and
-`3DS_mini_by_MarsTaco_app_icons_32.zip`. Sources, per `SPRUCE/CREDITS.txt`:
+Animated preview
+preview.gif is built from this theme's rendered screenshots; preview.png is the
+same main-menu render downscaled. No new third-party content.
 
-- "Icons: tenlevels"; "RetroActive icon set -- baxysquare, baxy-retroarch-themes"
-  (MIT License), https://github.com/baxysquare/baxy-retroarch-themes ;
-  "EasyRPG swirl -- the EasyRPG Project (easyrpg.org)".
-- `SPRUCE/README.md` adds: "Console icons: Default OnionOS (libretro
-  systematic) with additional from retroactive"; "Icons: By Icons8 - Forma".
-- "System names, logos and hardware designs belong to their respective owners."
+Outstanding provenance
+The OnionOS/libretro-derived console icons, the Icons8-attributed app glyphs,
+and the Gemini-generated art and audio have no licence name or link in this
+repository: they are inherited or AI-generated with no third-party samples.
+No new licence is claimed for them here.
 
-Upstream does not split those sources per file. Only the RetroActive subset
-has an explicit permissive licence here (MIT); the OnionOS/libretro-derived
-remainder and the Icons8-attributed app glyphs have no stated licence in this
-repo. The repo's `README.md` carries a takedown policy, not a bundle licence.
-`SUPPORTED_SYSTEMS.md` and `SUPPORTED_APPS.md` list every shipped shortname.
-Recolouring is a derivative of those assets and does not change their terms.
-No Nintendo wordmark or brand text appears; several glyphs are stylised,
-unbranded depictions of console hardware, accepted as the neutral-style
-interpretation for ticket 04.
-
-Loading wallpaper and frames (skin/app_loading_bg.png, skin/app_loading_01.png
-... skin/app_loading_05.png, skin/app_loading_merged.png):
-Supplied for this theme by the user as
-`3DS_mini_by_MarsTaco_ticket05_option3.zip` (2026-11-28), replacing an earlier
-in-repo proposal. Artwork: #1C1C1C backdrop with a subtle dashed rounded frame,
-a white gamepad silhouette and a blue-to-green progress glow over five 100x480
-frames. app_loading_merged.png is the pre-composited bg + last frame that
-Pixel2.sh uses first, so no stale SPRUCE wallpaper can win. No separate licence
-was supplied with this set; it is included here as contributed artwork. No
-third-party logo or trademark is used.
-
-In-game menu configuration (igm.json):
-Palette configuration only, no artwork. Follows the user's option3 artwork:
-panel_bg #2B2B2B, accent/title rule #2BFF9B, selection #3D3D3D and dim_bg
-#1C1C1C, using the theme's own Inter-Medium.ttf. Written against the
-documented spruceOS igm.json keys; no third-party asset. As documented by
-RetroArch/igm/README.md, a theme igm.json takes precedence over the user's
-In-Game Menu colourway.
-
-In-game POPUP panel (skin/bg-pop-menu-4.png):
-Also from `3DS_mini_by_MarsTaco_ticket05_option3.zip`: a #2B2B2B rounded panel
-with a bright green top rule and a dark bottom rule, replacing the theme's
-generated #2D2D2D panel. Same contributed-artwork terms as the loading set.
-
-No Nintendo logo, wordmark or brand text appears in any of the ticket 05 assets.
-The stock charging frames (skin/charging-01..05.png) were deliberately left
-untouched: they have no consumer in current PyUI/RetroArch code and their
-OnionOS provenance is still unresolved.
-
-This file records the source and licence of the assets added for tickets 02,
-03, 04 and 05; it makes no claim about the other files shipped in the theme.
+Covers tickets 02 through 06; makes no claim about other theme files.

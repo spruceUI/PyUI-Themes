@@ -26,7 +26,7 @@ Themes here are in .7z format; you can place them into your `/Themes` folder and
         <img title="3DS mini by MarsTaco" width="200px" src="https://raw.githubusercontent.com/spruceUI/PyUI-Themes/main/Themes/3DS%20mini%20by%20MarsTaco/preview.png" /><br/>
         <b>3DS mini by MarsTaco</b></a><br/>
         <small><i>MarsTaco</i></small><br/>
-        <small>3DS inspired theme for Miyoo Mini</small><br/>
+        <small>3DS inspired theme for spruceOS, designed to the TrimUI Brick standard</small><br/>
         </td>
 <td align="center" valign="top" width="33.33%">
         <br/>

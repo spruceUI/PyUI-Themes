@@ -2,18 +2,15 @@
     "showBottomBar": true,
     "name": "3DS mini",
     "author": "MarsTaco",
-    "description": "3DS inspired theme for Miyoo Mini",
+    "description": "3DS inspired theme for spruceOS, designed to the TrimUI Brick standard",
     "batteryPercentage": {
-        "visible": false,
         "color": "#FFFFFF"
     },
     "title": {
-        "font": "Inter-Medium.ttf",
-        "size": 30,
         "color": "#FFFFFF"
     },
     "hint": {
-        "font": "Inter-Medium.ttf",
+        "font": "VarelaRound-Regular.ttf",
         "size": 18,
         "color": "#FFFFFF",
         "contextbuttons": true
@@ -27,23 +24,20 @@
         "color": "#FFFFFF"
     },
     "grid": {
-        "font": "NuberNext-DemiBold.ttf",
+        "font": "VarelaRound-Regular.ttf",
         "grid1x4": 18,
         "grid3x4": 18,
-        "color": "#686868",
+        "color": "#8A8A8A",
         "selectedcolor": "#FFFFFF"
     },
     "list": {
-        "font": "NuberNext-DemiBold.ttf",
+        "font": "VarelaRound-Regular.ttf",
         "size": 23,
-        "color": "#686868",
+        "color": "#8A8A8A",
         "selectedcolor": "#FFFFFF"
     },
-    "hideLabels": {
-        "icons": true,
-        "hints": true
-    },
     "mainMenuShowTextGridMode": false,
+    "systemSelectShowTextGridMode": false,
     "fullScreenGridGameMenuResizeType": "FIT",
     "showBottomBarButtons": "Contextual",
     "showClock": false,

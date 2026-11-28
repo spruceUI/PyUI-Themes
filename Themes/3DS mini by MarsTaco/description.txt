@@ -1,1 +1,1 @@
-3DS inspired theme for Miyoo Mini.
+3DS inspired theme for spruceOS, designed to the TrimUI Brick standard.
