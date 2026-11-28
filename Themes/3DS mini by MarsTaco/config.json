@@ -14,9 +14,12 @@
     },
     "hint": {
         "font": "Inter-Medium.ttf",
-        "size": 0,
-        "color": "#101010"
+        "size": 18,
+        "color": "#FFFFFF",
+        "contextbuttons": true
     },
+    "confirmText": "Select",
+    "backText": "Back",
     "currentpage": {
         "color": "#FFFFFF"
     },
@@ -28,19 +31,21 @@
         "grid1x4": 18,
         "grid3x4": 18,
         "color": "#686868",
-        "selectedcolor": "#686868"
+        "selectedcolor": "#FFFFFF"
     },
     "list": {
         "font": "NuberNext-DemiBold.ttf",
         "size": 23,
-        "color": "#FFFFFF"
+        "color": "#686868",
+        "selectedcolor": "#FFFFFF"
     },
     "hideLabels": {
         "icons": true,
         "hints": true
     },
     "mainMenuShowTextGridMode": false,
-    "showBottomBarButtons": false,
+    "fullScreenGridGameMenuResizeType": "FIT",
+    "showBottomBarButtons": "Contextual",
     "showClock": false,
     "displayVolumeNumbers": true
 }
