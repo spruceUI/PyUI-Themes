@@ -1,0 +1,13 @@
+3DS mini by MarsTaco — asset credits
+
+Keyboard keycaps and backdrop (skin/bg-btn-01-n.png, skin/bg-btn-01-f.png,
+skin/bg-grid-s.png):
+Original artwork drawn for this theme from its own palette — #282828 panel,
+#3D3D3D border, #3E3E3E selected fill and #6BB232 corner brackets. Dedicated
+to the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+Redistribution, modification and commercial use are permitted without
+attribution. No third-party artwork, logo or trademark is used.
+
+This file records only the source and licence of the keyboard assets added
+for ticket 02; it makes no claim about the other files shipped in the theme.
