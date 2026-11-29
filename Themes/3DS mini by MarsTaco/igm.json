@@ -4,8 +4,8 @@
         "dim_bg": "#1C1C1CE6",
         "panel_bg": "#2B2B2BFF",
         "selection": "#3D3D3D80",
-        "accent": "#2BFF9BFF",
-        "title_line": "#2BFF9B99",
+        "accent": "#2BFF9EFF",
+        "title_line": "#2BFF9EFF",
         "text": "#DCDCDCFF",
         "text_selected": "#FFFFFFFF",
         "text_title": "#FFFFFFFF",
@@ -23,11 +23,11 @@
         "preview": true
     },
     "font": {
-        "path": "Inter-Medium.ttf",
+        "path": "VarelaRound-Regular.ttf",
         "size_pct": 5.0,
         "size_small_pct": 3.5714286
     },
     "text": {
-        "title": ""
+        "title": "3DS Mini Menu"
     }
 }

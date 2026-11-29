@@ -14,8 +14,9 @@ orange #F8CA0B palette.
 Interactive sounds
 sound/change.wav, sound/bgm.mp3, sound/bgm.__safe__.ogg: generated with Google
 Gemini and contributed for this theme by The99sPuppycat; the .ogg is derived
-from the MP3. Converted for device playback as a 44.1 kHz mono click and a
-48 kHz mono BGM (21.8 s). No third-party audio, sample or trademark.
+from the MP3. Converted for spruceOS playback as a 44.1 kHz mono click and a
+44.1 kHz mono BGM (21.8 s) with 6 dB of headroom so the TrimUI Brick speaker
+does not distort. No third-party audio, sample or trademark.
 
 Inherited and recoloured assets
 Console and app icons (icons/, icons/sel/, icons/app/), top bar and list
