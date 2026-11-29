@@ -41,6 +41,6 @@
     "fullScreenGridGameMenuResizeType": "FIT",
     "showBottomBarButtons": "Contextual",
     "showClock": false,
-    "displayVolumeNumbers": false,
-    "displayBatteryPercent": false
+    "displayVolumeNumbers": true,
+    "displayBatteryPercent": true
 }
