@@ -4,7 +4,7 @@ New artwork
 Keyboard keycaps, backdrop, input bar, loading frames (app_loading_*.png,
 app_loading_merged.png), in-game popup panel (bg-pop-menu-4.png), in-game menu
 config (igm.json), and preview images: Gemini-generated and contributed for
-this theme by the contributor. No CC0 or other licence is asserted for the
+this theme by The99sPuppycat. No CC0 or other licence is asserted for the
 generated output; no third-party artwork or trademark.
 Status icons (skin/icon-wifi-*.png, skin/icon-bluetooth-*.png,
 skin/icon-volume-*.png, skin/ic-power-charge-*.png, skin/power-*-icon.png):
@@ -13,7 +13,7 @@ orange #F8CA0B palette.
 
 Interactive sounds
 sound/change.wav, sound/bgm.mp3, sound/bgm.__safe__.ogg: generated with Google
-Gemini and contributed for this theme by the contributor; the .ogg is derived
+Gemini and contributed for this theme by The99sPuppycat; the .ogg is derived
 from the MP3. Converted for device playback as a 44.1 kHz mono click and a
 48 kHz mono BGM (21.8 s). No third-party audio, sample or trademark.
 
