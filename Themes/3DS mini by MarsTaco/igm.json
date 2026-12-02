@@ -1,0 +1,33 @@
+{
+    "name": "3DS mini by MarsTaco",
+    "colors": {
+        "dim_bg": "#1C1C1CE6",
+        "panel_bg": "#2B2B2BFF",
+        "selection": "#3D3D3D80",
+        "accent": "#2BFF9EFF",
+        "title_line": "#2BFF9EFF",
+        "text": "#DCDCDCFF",
+        "text_selected": "#FFFFFFFF",
+        "text_title": "#FFFFFFFF",
+        "text_shadow": "#000000C0",
+        "battery": "#DCDCDCFF"
+    },
+    "layout": {
+        "panel_w_pct": 44.0,
+        "item_h_pct": 8.0,
+        "title_h_pct": 8.0,
+        "accent_bar": true,
+        "accent_w_pct": 1.25,
+        "separator_h_px": 1,
+        "shadow": false,
+        "preview": true
+    },
+    "font": {
+        "path": "VarelaRound-Regular.ttf",
+        "size_pct": 5.0,
+        "size_small_pct": 3.5714286
+    },
+    "text": {
+        "title": "3DS Mini Menu"
+    }
+}

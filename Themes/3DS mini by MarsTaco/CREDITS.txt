@@ -1,0 +1,44 @@
+3DS mini by MarsTaco — asset credits
+
+New artwork
+Keyboard keycaps, backdrop, input bar, loading frames (app_loading_*.png,
+app_loading_merged.png), in-game popup panel (bg-pop-menu-4.png), in-game menu
+config (igm.json), and preview images: Gemini-generated and contributed for
+this theme by The99sPuppycat. No CC0 or other licence is asserted for the
+generated output; no third-party artwork or trademark.
+Status icons (skin/icon-wifi-*.png, skin/icon-bluetooth-*.png,
+skin/icon-volume-*.png, skin/ic-power-charge-*.png, skin/power-*-icon.png):
+same generated source, no third-party artwork; original blue #23A3E7 and
+orange #F8CA0B palette.
+
+Interactive sounds
+sound/change.wav, sound/bgm.mp3, sound/bgm.__safe__.ogg: generated with Google
+Gemini and contributed for this theme by The99sPuppycat; the .ogg is derived
+from the MP3. Converted for spruceOS playback as a 44.1 kHz mono click and a
+44.1 kHz mono BGM (21.8 s) with 6 dB of headroom so the TrimUI Brick speaker
+does not distort. No third-party audio, sample or trademark.
+
+Inherited and recoloured assets
+Console and app icons (icons/, icons/sel/, icons/app/), top bar and list
+highlights are recoloured or derived from assets already shipped in this theme
+and in upstream SPRUCE. Upstream credits (SPRUCE/CREDITS.txt) name tenlevels,
+RetroActive by baxysquare (MIT), EasyRPG, OnionOS/libretro and Icons8 Forma.
+No Nintendo logo, wordmark or brand text appears.
+
+Fonts
+VarelaRound-Regular.ttf — Varela Round, Copyright 2023 The Varela Round Project
+Authors, SIL Open Font License 1.1; full text in OFL-VarelaRound.txt.
+Inter-Medium.ttf — Inter, SIL Open Font License 1.1 (bundled fallback).
+NuberNext-DemiBold.ttf was removed: commercial family, no redistribution licence.
+
+Animated preview
+preview.gif is built from this theme's rendered screenshots; preview.png is the
+same main-menu render downscaled. No new third-party content.
+
+Outstanding provenance
+The OnionOS/libretro-derived console icons, the Icons8-attributed app glyphs,
+and the Gemini-generated art and audio have no licence name or link in this
+repository: they are inherited or AI-generated with no third-party samples.
+No new licence is claimed for them here.
+
+Covers tickets 02 through 06; makes no claim about other theme files.
