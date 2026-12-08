@@ -40,7 +40,47 @@
     "systemSelectShowTextGridMode": false,
     "fullScreenGridGameMenuResizeType": "FIT",
     "showBottomBarButtons": "Contextual",
-    "showClock": false,
+    "showClock": true,
+    "topBarInitialXOffset": 90,
     "displayVolumeNumbers": true,
-    "displayBatteryPercent": true
+    "displayBatteryPercent": true,
+    "themedLoadingScreens": "Theme Default",
+    "loadingScreens": {},
+    "screensaver": {
+        "bgImage": "",
+        "bgColor": "#000000",
+        "overlayColor": "#000000",
+        "overlayOpacity": 0.3,
+        "blur": 0,
+        "screensaverTimeoutSec": 60,
+        "lowPowerWhileIdle": true,
+        "dimBacklight": true,
+        "widgets": [
+            {
+                "type": "clock",
+                "x": 0.5,
+                "y": 0.32,
+                "fontSize": 110,
+                "color": "#FFFFFF",
+                "font": "VarelaRound-Regular.ttf",
+                "enabled": true
+            },
+            {
+                "type": "date",
+                "x": 0.5,
+                "y": 0.48,
+                "fontSize": 36,
+                "color": "#DDDDDD",
+                "font": "VarelaRound-Regular.ttf"
+            },
+            {
+                "type": "battery",
+                "x": 0.5,
+                "y": 0.66,
+                "fontSize": 30,
+                "color": "#2BFF9E",
+                "style": "percent"
+            }
+        ]
+    }
 }
