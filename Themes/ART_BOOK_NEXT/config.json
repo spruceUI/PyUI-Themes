@@ -2,7 +2,7 @@
     "showBottomBar": true,
     "name": "Artbook Next",
     "author": "Anthony Caccese",
-    "description": "the iconic Artbook Next theme adapted to PyUI",
+    "description": "the iconic Artbook Next theme adapted to PyUI, with Next and Noir variants",
     "title": {
         "font": "Roboto-Regular.ttf",
         "size": 25,
