@@ -1,0 +1,16 @@
+{
+    "formatVersion": 1,
+    "variants": {
+        "default": "blue",
+        "list": [
+            {
+                "id": "blue",
+                "name": "Blue"
+            },
+            {
+                "id": "dark-grey",
+                "name": "Dark Grey"
+            }
+        ]
+    }
+}
