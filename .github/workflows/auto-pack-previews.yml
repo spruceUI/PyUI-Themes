@@ -37,7 +37,7 @@ jobs:
           mkdir -p temp_previews
           
           # Copy and rename all preview files
-          find Themes -type f \( -name "preview.png" -o -name "preview.gif" \) | while IFS= read -r preview; do
+          find Themes -mindepth 2 -maxdepth 2 -type f \( -name "preview.png" -o -name "preview.gif" \) | while IFS= read -r preview; do
             theme_name=$(echo "$preview" | cut -d'/' -f2)
             extension=$(echo "$preview" | grep -o '\.[^.]*$')
             cp "$preview" "temp_previews/${theme_name}${extension}"
