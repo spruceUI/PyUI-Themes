@@ -1,0 +1,65 @@
+myACNH (Night v.) Miyoo Flip Theme by mp3li — Flip edition license notice
+
+Copyright (c) 2026 mp3li
+
+This is the Miyoo Flip and Miyoo Mini Flip spruceOS edition of the published Y1/Y2 theme by mp3li. The terms below govern this Flip theme package and its matching screensaver, to the extent of mp3li's own contributions. References to Y1/Y2 in the original terms describe the earlier edition; the permissions and restrictions also apply to this Miyoo edition. Third-party images, characters, names, and other material remain subject to their respective owners' rights.
+
+MIYOO MODIFICATION AND REUSE
+You may modify this theme for personal use. If you share or publicly describe a modified version where permitted, credit mp3li in both the description field of the modified Miyoo theme's config.json and the public page, post, or listing. Using this theme's configuration, backgrounds, icons, or other files as a starting point for another theme counts as a modification under these terms. For Y1/Y2 editions, the equivalent theme configuration description field applies.
+
+THEME GARDEN DISTRIBUTION EXCEPTION — MIYOO EDITION
+For this Miyoo edition, mp3li additionally authorizes the spruceUI team to host
+and distribute the theme through https://github.com/spruceUI/PyUI-Themes,
+its release downloads, and the official spruceOS Theme Garden. This includes
+keeping the theme in repository history, creating installation archives,
+and displaying and packaging its supplied preview for the theme catalog.
+Keep this license notice and the mp3li author credit with the theme.
+
+This exception supersedes conflicting restrictions below on third-party
+hosting, theme directories, collections, mirrors, and bundled archives ONLY
+for the official distribution channels and packaging described above.
+All other existing terms remain in effect. This exception applies only to
+mp3li’s original contributions; it does not grant rights to third-party
+artwork, characters, names, fonts, or other third-party material.
+
+mp3li claims ownership only of original contributions, including original
+design, layout, configuration, and artwork created by mp3li. Third-party
+fonts, source artwork, characters, names, logos, and other third-party
+material remain the property of their respective owners. Their inclusion
+does not imply ownership by mp3li or affiliation with or endorsement by
+those owners. This notice does not replace their applicable license terms.
+
+UNOFFICIAL FAN THEME NOTICE
+This theme references Animal Crossing: New Horizons. mp3li does not own the third-party characters, franchise names, logos, or source artwork used here. All rights in those elements remain with their respective rights holders. This theme is unofficial and is not affiliated with or endorsed by those rights holders.
+
+FREE ACCESS FOR THIS FAN THEME
+This theme includes Animal Crossing: New Horizons material that mp3li does not own or commercially license. The complete theme package, including its images and matching screensaver, is available free of charge and will remain free. It is not, and will never be, placed behind a paywall or restricted to paid members. Voluntary paid Patreon support does not provide exclusive access to this or other such fan themes.
+
+ACNH FLIP EDITION TERMS
+
+PERSONAL USE
+You may download, install, and use this theme for personal, non-commercial use on a compatible Miyoo device.
+
+MODIFICATION AND REUSE
+You may edit this theme for personal use. If you share or publicly describe a modified version where permitted, credit mp3li in both the modified theme's config.json description and the public page, post, or listing. Reuse of this theme's configuration, backgrounds, icons, or other files as a starting point for another theme is a modification subject to that credit requirement.
+
+ORIGINAL DOWNLOAD AND REDISTRIBUTION
+The unmodified original theme is available only from mp3li's official Patreon. Third parties may not rehost, mirror, bundle, sell, sublicense, or place the original theme behind a paywall.
+
+INTELLECTUAL PROPERTY
+Animal Crossing characters, names, logos, and source artwork belong to their respective rights holders. mp3li claims rights only in their original contributions to this theme.
+
+NO WARRANTY
+This theme is provided as is, without warranty of any kind. To the extent permitted by law, mp3li is not liable for claims or damages arising from its use.
+
+CONTACT
+For permission beyond these terms, contact mp3li through their official channels.
+
+────────────────────────────────────────
+MIYOO/Y1/Y2 THEME LICENSE TERMS
+────────────────────────────────────────
+
+myACNH (Night v.) Theme by mp3li
+Copyright (c) 2026 mp3li
+
+This theme may not be taken and hosted elsewhere. The only download location of this theme is the original creator, mp3li, on their Patreon. Community members may edit and change mp3li themes as long as they credit mp3li in their config description and public description.

@@ -1,0 +1,114 @@
+myStudioGhibli (Princess Mononoke V.) Miyoo Flip Theme by mp3li — Flip edition license notice
+
+Copyright (c) 2026 mp3li
+
+This is the Miyoo Flip and Miyoo Mini Flip spruceOS edition of the published Y1/Y2 theme by mp3li. The terms below govern this Flip theme package and its matching screensaver, to the extent of mp3li's own contributions. References to Y1/Y2 in the original terms describe the earlier edition; the permissions and restrictions also apply to this Miyoo edition. Third-party images, characters, names, and other material remain subject to their respective owners' rights.
+
+MIYOO MODIFICATION AND REUSE
+You may modify this theme for personal use. If you share or publicly describe a modified version where permitted, credit mp3li in both the description field of the modified Miyoo theme's config.json and the public page, post, or listing. Using this theme's configuration, backgrounds, icons, or other files as a starting point for another theme counts as a modification under these terms. For Y1/Y2 editions, the equivalent theme configuration description field applies.
+
+THEME GARDEN DISTRIBUTION EXCEPTION — MIYOO EDITION
+For this Miyoo edition, mp3li additionally authorizes the spruceUI team to host
+and distribute the theme through https://github.com/spruceUI/PyUI-Themes,
+its release downloads, and the official spruceOS Theme Garden. This includes
+keeping the theme in repository history, creating installation archives,
+and displaying and packaging its supplied preview for the theme catalog.
+Keep this license notice and the mp3li author credit with the theme.
+
+This exception supersedes conflicting restrictions below on third-party
+hosting, theme directories, collections, mirrors, and bundled archives ONLY
+for the official distribution channels and packaging described above.
+All other existing terms remain in effect. This exception applies only to
+mp3li’s original contributions; it does not grant rights to third-party
+artwork, characters, names, fonts, or other third-party material.
+
+mp3li claims ownership only of original contributions, including original
+design, layout, configuration, and artwork created by mp3li. Third-party
+fonts, source artwork, characters, names, logos, and other third-party
+material remain the property of their respective owners. Their inclusion
+does not imply ownership by mp3li or affiliation with or endorsement by
+those owners. This notice does not replace their applicable license terms.
+
+UNOFFICIAL FAN THEME NOTICE
+This theme references Studio Ghibli films. mp3li does not own the third-party characters, franchise names, logos, or source artwork used here. All rights in those elements remain with their respective rights holders. This theme is unofficial and is not affiliated with or endorsed by those rights holders.
+
+FREE ACCESS FOR THIS FAN THEME
+This theme includes Studio Ghibli films material that mp3li does not own or commercially license. The complete theme package, including its images and matching screensaver, is available free of charge and will remain free. It is not, and will never be, placed behind a paywall or restricted to paid members. Voluntary paid Patreon support does not provide exclusive access to this or other such fan themes.
+
+────────────────────────────────────────
+MIYOO/Y1/Y2 THEME LICENSE TERMS
+────────────────────────────────────────
+
+myStudio Ghibli (Princess Mononoke V.) Theme by mp3li License
+Copyright (c) 2026 mp3li
+
+This license applies to the myStudio Ghibli (Princess Mononoke V.) Theme for the Innioasis Y1 and Y2 MP3 Players,
+created and distributed by mp3li.
+
+────────────────────────────────────────
+PERMISSIONS
+────────────────────────────────────────
+
+1. Personal Use  
+You are permitted to download, install, and use this theme for personal,
+non-commercial use on compatible devices.
+
+2. Modification and Derivative Works  
+Community members may modify this theme or use it as a base for their own themes,
+provided that ALL of the following conditions are met:
+
+• Credit to "mp3li" is included in the theme's config file description field.
+• Credit to "mp3li" is clearly stated in the online description wherever the
+  modified theme is shared or referenced.
+
+────────────────────────────────────────
+DISTRIBUTION RESTRICTIONS
+────────────────────────────────────────
+
+1. Authorized Hosting Only  
+This theme may ONLY be hosted, distributed, or posted by the original creator,
+mp3li, and ONLY on the following platforms:
+
+• mp3li’s official Patreon
+• mp3li’s official GitHub repositories
+
+2. Prohibited Redistribution  
+This theme may NOT be:
+
+• Re-hosted by any third party
+• Uploaded to theme websites, directories, archives, or collections
+• Distributed via mirrors, bundles, or packs
+• Sold, sublicensed, or monetized by anyone other than the creator
+
+Redistribution of this theme outside the authorized platforms listed above is
+strictly prohibited.
+
+────────────────────────────────────────
+INTELLECTUAL PROPERTY NOTICE
+────────────────────────────────────────
+
+This theme is an original creative work by mp3li.
+
+• mp3li retains ownership of all original design work, layout, configuration,
+  and visual assets created specifically for this theme.
+• Any third-party imagery, names, or references related to the Studio Ghibli franchise/company
+  are the property of their respective copyright holders.
+• mp3li does not claim ownership of any Studio Ghibli-related intellectual property
+  and asserts rights only over their original creative contributions.
+
+────────────────────────────────────────
+NO WARRANTY
+────────────────────────────────────────
+
+This software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and non-infringement. In no event shall the
+author be liable for any claim, damages, or other liability arising from the
+use of this theme.
+
+────────────────────────────────────────
+CONTACT
+────────────────────────────────────────
+
+For permissions beyond the scope of this license, please contact the creator
+directly through mp3li’s official platforms.
