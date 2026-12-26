@@ -35,6 +35,20 @@ CREDITS — darkDS by cristaloyde (v2.5 spruceOS Upgrade)
     bt-off/on/connected)
   * 99 distinct icons/sel/<sys>.png Selection Bracket variants
   * 3 new pure-white 1-bit pixel app icons (cheevos.png, fnkey.png, zitch.png)
+  * Regen Upgrade Pack additions:
+    - Redesigned Search Input bar (bg-keyboard-entry.png: DS Lite recessed
+      scanline window with 2px beveled slate frame, no corner brackets)
+    - 5 pure-white 1-bit pixel app icons (accentcolor, buttonreader,
+      netplay, portmaster, icon.png) matching darkDS's native white app set
+    - 6 brand-new colorful pixel-art system hardware icons (3ds, gamate,
+      pc88, pcfx, thomson, zx81) + 15 exact colorful darkDS aliases (both
+      icons/ and icons/sel/ -> 120 systems total)
+    - 15 crisp White + Slate (#8AA2B2) pixel-art Settings icons
+      (icon-brightness-48, icon-theme, icon-language-48, icon-vibrate-48,
+      icon-font-size, icon-setting-wifi, icon-wifi-connected,
+      icon-hotspot-wifi, icon-device-info-48, icon-factory-reset-48,
+      icon-usb-storage, icon-joystick-calibrate, icon-key-setting-48,
+      icon-Shutdown, icon-TF)
 - Screensaver (1024x768 native):
   * Static base scene generated with AI image generation (Gemini Imagen)
     in darkDS slate pixel-art style, then watermark-cleaned and overlaid
