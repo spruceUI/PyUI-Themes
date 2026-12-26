@@ -788,7 +788,7 @@ Themes here are in .7z format; you can place them into your `/Themes` folder and
         <img title="darkDS+ by the99spuppycat" width="200px" src="https://raw.githubusercontent.com/spruceUI/PyUI-Themes/main/Themes/darkDS%2B%20by%20the99spuppycat/preview.png" /><br/>
         <b>darkDS+ by the99spuppycat</b></a><br/>
         <small><i>the99spuppycat</i></small><br/>
-        <small>An upgraded version of darkDS by cristaloyde, expanded and redrawn for spruceOS. The original darkDS by cristaloyde remains available as its own untouched theme entry.</small><br/>
+        <small>An expanded take on darkDS by cristaloyde for spruceOS — wider system coverage, redrawn icons and lists, themed loading screens and an in-game menu.</small><br/>
         </td>
 </tr>
 </table>
