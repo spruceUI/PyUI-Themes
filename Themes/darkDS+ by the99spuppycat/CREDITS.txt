@@ -81,7 +81,7 @@ theme entry with the original author's blessing (cristaloyde, 2026-12-27:
 
 6. BOOT EXTRAS
 - Existing `.add files for custom boot logo and boot sound/` directory from
-  cristaloyde's release is retained unchanged during repository merge.
+  cristaloyde's release, carried over as-is.
 
 7. OUTSTANDING MERGE / VERIFICATION ITEMS FOR IMPLEMENTATION AGENT
 - Retain existing `.add files for custom boot logo
