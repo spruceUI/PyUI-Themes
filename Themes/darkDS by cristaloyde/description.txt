@@ -1,0 +1,1 @@
+A DS-like dark menu for spruceOS by cristaloyde (v2.5 upgrade: 640x480 master, contextual hints, DS Lite loading & aurora screensaver, 99 system icons + sel/, 34 app icons, IGM theme, and ambient BGM).

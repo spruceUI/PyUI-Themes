@@ -1,0 +1,72 @@
+========================================================================
+CREDITS — darkDS by cristaloyde (v2.5 spruceOS Upgrade)
+========================================================================
+
+1. ORIGINAL THEME & ATTRIBUTION
+- Original Theme Author: cristaloyde (darkDS-v2.5 for spruceOS)
+- Partial Base: muDS Dark by WhoIsQuote (originally for muOS)
+- Theme Tooling Notice: spruce-theme-builder (https://github.com/nco-design/)
+- Original Main Menu Tiles (ic-*-n/f.png), Existing System Icons (86),
+  Existing App Icons (31), and Sound Effect (change.wav): preserved from
+  cristaloyde's darkDS release and normalized for 640x480 master parity.
+
+2. INHERITED / RESTYLED ICON SOURCES
+- Pico-8 theme by 369px (partial icon basis in original darkDS).
+- Nintendo DS menu and Nintendo Badge Arcade via spriters-resource.com
+  (original darkDS icon adaptations).
+- SPRUCE default theme icons (spruceOS): subject reference used to restyle
+  12 missing system icons (3do, atomiswave, coco, dsi, fake08, gametank,
+  jaguar, loopy, mkxp-z, pc98, saturn, vic20) into darkDS pixel-art style.
+  j2me.png was drawn from scratch as a darkDS pixel-art candybar phone.
+
+3. NEW & UPGRADED ARTWORK (v2.5 UPGRADE PACK)
+- Programmatic pixel-art UI chrome (Python/PIL, handmade code-drawn):
+  * Main menu tile canvas alignment & 4-corner Selection Brackets (#8AA2B2)
+  * Core skin surfaces: background.png, bg-title.png, tips-bar-bg.png,
+    bg-list-l.png (640x65 crop-safe), bg-game-item-single-f.png
+  * Contextual hints (context-a/b/x.png) & native keyboard Option B
+    (bg-grid-s.png, bg-btn-01-n/f.png, bg-keyboard-entry.png)
+  * DS Lite clamshell loading sequence (app_loading_bg.png,
+    app_loading_01..05.png, app_loading_merged.png), uniform-level battery
+    charging sequence (charging-01..05.png), and progress bar row
+    (progress-dot.png, loading-progress-l/m/r.png)
+  * 44 distinct 48x48 status & volume icons (icon-volume-00..20.png,
+    power-*-percent.png, power-charge-*-percent.png, wifi-00..04/locked,
+    bt-off/on/connected)
+  * 99 distinct icons/sel/<sys>.png Selection Bracket variants
+  * 3 new pure-white 1-bit pixel app icons (cheevos.png, fnkey.png, zitch.png)
+- Screensaver (1024x768 native):
+  * Static base scene generated with AI image generation (Gemini Imagen)
+    in darkDS slate pixel-art style, then watermark-cleaned and overlaid
+    with a programmatic 24-frame Bayer 4x4 dithered calm vertical pixel
+    aurora animation (skin/screensaver.gif + static skin/screensaver.png).
+- In-Game Menu (igm.json):
+  * Layout geometry adapted from spruceOS standard 3DS-mini gold reference
+    (by MarsTaco), themed with darkDS palette tokens and #8AA2B2FF accent.
+
+4. SOUNDS & MUSIC
+- sound/change.wav: original darkDS dry tactile click by cristaloyde,
+  resampled from 65456 Hz stereo (-26.5 dBFS peak) to spruceOS sound
+  contract (44.1 kHz mono 16-bit PCM, -10.0 dBFS peak) so clicks sit
+  cleanly above BGM. Duplicate change.mp3 removed.
+- sound/bgm.mp3: newly generated dry minimalist dark hardware OS menu
+  background loop (E major / C# minor, 62 BPM, 60s seamless fade-loop,
+  low-passed at 1400 Hz, -23 LUFS, 44.1 kHz 128 kbps MP3) created with
+  Google Lyria music generation and mastered via ffmpeg to harmonize
+  with change.wav without crowding the 2 kHz click band.
+
+5. FONTS
+- nunwen.ttf: retained verbatim from original darkDS release by cristaloyde.
+  No unverified third-party licence is asserted beyond original theme
+  provenance.
+
+6. BOOT EXTRAS
+- Existing `.add files for custom boot logo and boot sound/` directory from
+  cristaloyde's release is retained unchanged during repository merge.
+
+7. OUTSTANDING MERGE / VERIFICATION ITEMS FOR IMPLEMENTATION AGENT
+- Retain existing `.add files for custom boot logo
+  and boot sound/` from the upstream repo; remove 0-byte legacy `bgm.mp3`
+  and duplicate `change.mp3`.
+- Capture real on-device / PC-harness screenshots to rebuild `preview.png`
+  (480x360) and `preview.gif` (no AI-generated previews).
