@@ -1,9 +1,14 @@
 ========================================================================
-CREDITS — darkDS by cristaloyde (v2.5 spruceOS Upgrade)
+CREDITS — darkDS+ by the99spuppycat
+An expanded version of darkDS by cristaloyde, published as its own separate
+theme entry with the original author's blessing (cristaloyde, 2026-12-27:
+"totally okay if you want to upload it as your own version"). The original
+"darkDS by cristaloyde" theme is kept untouched as a separate entry.
 ========================================================================
 
-1. ORIGINAL THEME & ATTRIBUTION
+1. ORIGINAL THEME & ATTRIBUTION (cristaloyde's work, inherited here)
 - Original Theme Author: cristaloyde (darkDS-v2.5 for spruceOS)
+- This entry's Author: the99spuppycat (all upgrade work in sections 2+ below)
 - Partial Base: muDS Dark by WhoIsQuote (originally for muOS)
 - Theme Tooling Notice: spruce-theme-builder (https://github.com/nco-design/)
 - Original Main Menu Tiles (ic-*-n/f.png), Existing System Icons (86),
