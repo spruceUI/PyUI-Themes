@@ -2,8 +2,7 @@
 CREDITS — darkDS+ by the99spuppycat
 An expanded version of darkDS by cristaloyde, published as its own separate
 theme entry with the original author's blessing (cristaloyde, 2026-12-27:
-"totally okay if you want to upload it as your own version"). The original
-"darkDS by cristaloyde" theme is kept untouched as a separate entry.
+"totally okay if you want to upload it as your own version").
 ========================================================================
 
 1. ORIGINAL THEME & ATTRIBUTION (cristaloyde's work, inherited here)
