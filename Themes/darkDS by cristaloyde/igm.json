@@ -1,0 +1,33 @@
+{
+    "name": "darkDS by cristaloyde",
+    "colors": {
+        "dim_bg": "#000000E6",
+        "panel_bg": "#161616FF",
+        "selection": "#2A364099",
+        "accent": "#8AA2B2FF",
+        "title_line": "#8AA2B2FF",
+        "text": "#656565FF",
+        "text_selected": "#FFFFFFFF",
+        "text_title": "#FFFFFFFF",
+        "text_shadow": "#000000C0",
+        "battery": "#8AA2B2FF"
+    },
+    "layout": {
+        "panel_w_pct": 44.0,
+        "item_h_pct": 8.0,
+        "title_h_pct": 8.0,
+        "accent_bar": true,
+        "accent_w_pct": 1.25,
+        "separator_h_px": 1,
+        "shadow": false,
+        "preview": true
+    },
+    "font": {
+        "path": "nunwen.ttf",
+        "size_pct": 5.0,
+        "size_small_pct": 3.5714286
+    },
+    "text": {
+        "title": "darkDS Menu"
+    }
+}
