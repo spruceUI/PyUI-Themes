@@ -33,7 +33,7 @@ CREDITS — darkDS by cristaloyde (v2.5 spruceOS Upgrade)
   * 44 distinct 48x48 status & volume icons (icon-volume-00..20.png,
     power-*-percent.png, power-charge-*-percent.png, wifi-00..04/locked,
     bt-off/on/connected)
-  * 99 distinct icons/sel/<sys>.png Selection Bracket variants
+  * 120 distinct icons/sel/<sys>.png clean brightened variants (bracket-free)
   * 3 new pure-white 1-bit pixel app icons (cheevos.png, fnkey.png, zitch.png)
   * Regen Upgrade Pack additions:
     - Redesigned Search Input bar (bg-keyboard-entry.png: DS Lite recessed
