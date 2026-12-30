@@ -782,6 +782,14 @@ Themes here are in .7z format; you can place them into your `/Themes` folder and
         <small><i>AccomplishedSir</i></small><br/>
         <small>minimalist theme with neomorphic elements</small><br/>
         </td>
+<td align="center" valign="top" width="33.33%">
+        <br/>
+        <a href="https://github.com/spruceUI/PyUI-Themes/releases/download/1/darkDS+_by_the99spuppycat.7z">
+        <img title="darkDS+ by the99spuppycat" width="200px" src="https://raw.githubusercontent.com/spruceUI/PyUI-Themes/main/Themes/darkDS%2B%20by%20the99spuppycat/preview.png" /><br/>
+        <b>darkDS+ by the99spuppycat</b></a><br/>
+        <small><i>the99spuppycat</i></small><br/>
+        <small>An expanded take on darkDS by cristaloyde for spruceOS — wider system coverage, redrawn icons and lists, themed loading screens and an in-game menu.</small><br/>
+        </td>
 </tr>
 </table>
 
