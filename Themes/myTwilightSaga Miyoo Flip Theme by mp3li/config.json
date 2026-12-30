@@ -1,0 +1,74 @@
+{
+  "name": "myTwilightSaga Miyoo Flip Theme by mp3li",
+  "author": "mp3li",
+  "description": "Twilight Saga theme for Miyoo Flip and Miyoo Mini Flip, adapted from my Y1 theme.",
+  "mainMenuViewType": "GRID",
+  "mainMenuColCount": 4,
+  "mainMenuRowCount": 1,
+  "mainMenuShowTextGridMode": false,
+  "mainMenuOrdering": [
+    "Recent",
+    "Collection",
+    "Favorite",
+    "Game",
+    "App",
+    "Setting"
+  ],
+  "recentsEnabled": true,
+  "collectionsEnabled": true,
+  "favoritesEnabled": true,
+  "appsEnabled": true,
+  "settingsEnabled": true,
+  "systemSelectViewType": "CAROUSEL",
+  "systemSelectShowTextGridMode": false,
+  "gameSystemSelectCarouselColCount": 5,
+  "carouselSystemUsePercentageMode": false,
+  "carouselSystemFixedWidth": 116,
+  "carouselSystemFixedSelectedWidth": 140,
+  "gameSelectionViewType": "TEXT_AND_IMAGE",
+  "appMenuViewType": "ICON_AND_DESC",
+  "showBottomBar": true,
+  "showBottomBarButtons": true,
+  "showTopBarText": true,
+  "showClock": true,
+  "showIndexText": true,
+  "batteryPercentage": {
+    "font": "zephyr.ttf",
+    "size": 19,
+    "color": "#ecebe9"
+  },
+  "title": {
+    "font": "zephyr.ttf",
+    "size": 29,
+    "color": "#ecebe9"
+  },
+  "hint": {
+    "font": "zephyr.ttf",
+    "size": 20,
+    "color": "#ecebe9"
+  },
+  "currentpage": {
+    "font": "zephyr.ttf",
+    "size": 22,
+    "color": "#ecebe9"
+  },
+  "total": {
+    "font": "zephyr.ttf",
+    "size": 22,
+    "color": "#ecebe9"
+  },
+  "grid": {
+    "font": "zephyr.ttf",
+    "grid1x4": 20,
+    "grid3x4": 18,
+    "color": "#ecebe9",
+    "selectedcolor": "#ecebe9"
+  },
+  "list": {
+    "font": "zephyr.ttf",
+    "size": 23,
+    "color": "#ecebe9",
+    "selectedcolor": "#ecebe9"
+  },
+  "carouselSystemSelectSidesHangOff": false
+}
