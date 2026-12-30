@@ -1,0 +1,20 @@
+{
+    "formatVersion": 1,
+    "variants": {
+        "default": "grey",
+        "list": [
+            {
+                "id": "grey",
+                "name": "Grey"
+            },
+            {
+                "id": "green",
+                "name": "Green"
+            },
+            {
+                "id": "logos",
+                "name": "Logos"
+            }
+        ]
+    }
+}

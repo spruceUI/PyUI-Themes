@@ -1,0 +1,16 @@
+{
+    "formatVersion": 1,
+    "variants": {
+        "default": "next",
+        "list": [
+            {
+                "id": "next",
+                "name": "Next"
+            },
+            {
+                "id": "noir",
+                "name": "Noir"
+            }
+        ]
+    }
+}
